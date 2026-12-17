@@ -1,8 +1,8 @@
 -r requirements.txt
-pytest==9.1.1
+pytest==9.2.0
 pytest-cov==7.1.0
-httpx==0.28.1
-ruff==0.16.9
+httpx==0.29.0
+ruff==0.17.7
 pip-audit==2.10.1
-pyyaml==6.0.3            # docs-site consistency test reads mkdocs.yml
-scikit-learn==1.9.1         # quantile model in scripts/duration_study.py; dev only
+pyyaml==6.0.4            # docs-site consistency test reads mkdocs.yml
+scikit-learn==1.10.0         # quantile model in scripts/duration_study.py; dev only
